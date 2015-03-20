@@ -1,0 +1,1 @@
+This page will have a summary of standard conventions for the REST API as well as links to documentation for each service.
