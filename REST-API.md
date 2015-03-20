@@ -23,3 +23,5 @@ As NemeStats is completely open source and free, we we've made the API completel
   * For services that require authorization (i.e. those that require an X-Auth-Token header), the service will return an HTTP 400 Bad Request response if the token is missing and an HTTP 401 Not Authorized response if the token is there, but is no longer valid.
   * HTTP 500 will be returned whenever there is an error on the server
   * Any other HTTP response codes will be explicitly documented in the respective service
+
+## Authentication
