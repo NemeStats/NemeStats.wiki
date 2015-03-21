@@ -27,5 +27,6 @@ As NemeStats is completely open source and free, we we've made the API completel
   * Any other HTTP response codes will be explicitly documented in the respective service
 
 ## Authentication
-[/Users](https://github.com/NemeStats/NemeStats/wiki/user-sessions)
+[/Users](https://github.com/NemeStats/NemeStats/wiki/REST-API---Users)
+
 /UserSessions
