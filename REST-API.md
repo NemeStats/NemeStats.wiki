@@ -1,7 +1,7 @@
 ## Purpose
 As NemeStats is completely open source and free, we we've made the API completely accessible so you can push data in and pull data out. This could be useful for building your own mobile app, pulling out data for analysis, etc.
 
-## General Conventions
+## General
 * Currently all services return data in the JSON format only
 * The API is versioned in the URL and will update whenever there are breaking changes to the API. That is, if a single service has a breaking change then all of the services will still continue to function on the old version, but the updated services would run through the new version. Here is an example of a versioned endpoint: 
 
@@ -17,7 +17,9 @@ As NemeStats is completely open source and free, we we've made the API completel
 * For GET requests, additional parameters or filters will be passed in via query string (e.g. `/api/v1/GamingGroups/13/Playedgames?startDate=2015-02-03`)
 * For services that require authentication (namely ones that allow data to be changed via POST/PUT/DELETE), a header for "X-Auth-Token" will need to be sent on the request to ensure that the consumer has the appropriate access.
 * All dates will be in the ISO-8601 format ([wikipedia entry](http://en.wikipedia.org/wiki/ISO_8601)). In most cases this will just be the date portion in UTC with no time information included. For example: 2015-03-20
-* Endpoints that have no content returned (e.g. a DELETE request) will return an object with { "httpStatusCode" : "200", "message" : "The player was successfully deleted!" }
+* Endpoints that have no content returned (e.g. a DELETE request) will return an object with:
+ 
+  `{ "httpStatusCode" : "200", "message" : "The player was successfully deleted!" }`
 * HTTP Status Codes
   * HTTP 200 will be returned on a normal success
   * For services that require authorization (i.e. those that require an X-Auth-Token header), the service will return an HTTP 400 Bad Request response if the token is missing and an HTTP 401 Not Authorized response if the token is there, but is no longer valid.
@@ -25,3 +27,4 @@ As NemeStats is completely open source and free, we we've made the API completel
   * Any other HTTP response codes will be explicitly documented in the respective service
 
 ## Authentication
+/UserSessions
