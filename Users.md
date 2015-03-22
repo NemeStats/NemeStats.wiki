@@ -30,7 +30,7 @@
 |---------|----------|
 | userId | Id of the newly created User |
 | playerId | Id of the newly created Player |
-| playerName | |
+| playerName | Name of the newly created player that was automatically added to the new gaming group. By default, the playerName will be {userName}. |
 | gamingGroupId | Id of the newly created Gaming Group |
 | gamingGroupName | Name of the newly created Gaming Group. Will be "{userName}'s Gaming Group" by default |
 | authenticationToken | A new authentication token that should be sent on subsequent requests that require authentication (as documented in the corresponding service) 
@@ -38,21 +38,21 @@
 
 **Example Response**
 
-{
+    {
 
-  "userId" : "15511",
+      "userId" : "15511",
 
-  "userName" : "myUsername",
+      "userName" : "myUsername",
 
-  "playerId" : "53311",
+      "playerId" : "53311",
 
-  "playerName" : "myUsername",
+      "playerName" : "myUsername",
 
-  "gamingGroupId" : "9151,
+      "gamingGroupId" : "9151,
 
-  "gamingGroupName" : "myUsername's Gaming Group",
+      "gamingGroupName" : "myUsername's Gaming Group",
 
-  "authenticationToken" : "ijd7ad89fdijfdfjoiad8f7d8fua98uduf9839ajdjf"
+      "authenticationToken" : "ijd7ad89fdijfdfjoiad8f7d8fua98uduf9839ajdjf"
 
-}
+    }
 
