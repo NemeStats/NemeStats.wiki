@@ -7,22 +7,22 @@
 
 | Parameter | Description |
 |---------|----------|
-| emailAddress | |
-| userName | |
-| password | |
+| emailAddress | Email address of the new Player |
+| userName | Username of the new Player |
+| password | Password of the new Player|
 
 
 **Example Request**
 
-{
+    {
 
-  "emailAddress" : "example@email.com",
+      "emailAddress" : "example@email.com",
 
-  "userName" : "myUsername",
+      "userName" : "myUsername",
 
-  "password" : "l33tp@assword!"
+      "password" : "l33tp@assword!"
 
-}
+    }
 
 **Response**
 
