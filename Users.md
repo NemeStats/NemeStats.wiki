@@ -38,6 +38,8 @@
 | authenticationToken | A new authentication token that should be sent on subsequent requests that require authentication (as documented in the corresponding service) 
 
 
+Returns an HTTP 400 status code with a descriptive method if the userName, email, or password is not valid.
+
 **Example Response**
 
     {
