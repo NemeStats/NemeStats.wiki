@@ -37,9 +37,6 @@
 | gamingGroupName | Name of the newly created Gaming Group. Will be "{userName}'s Gaming Group" by default |
 | authenticationToken | A new authentication token that should be sent on subsequent requests that require authentication (as documented in the corresponding service) 
 
-
-Returns an HTTP 400 status code with a descriptive method if the userName, email, or password is not valid.
-
 **Example Response**
 
     {
@@ -60,3 +57,5 @@ Returns an HTTP 400 status code with a descriptive method if the userName, email
 
     }
 
+**Possible Errors**
+Returns an HTTP 400 status code with a descriptive message if the User could not be registered due to an invalid userName, email, or password.
