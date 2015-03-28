@@ -15,13 +15,9 @@
 **Example Request**
 
     {
-
       "emailAddress" : "example@email.com",
-
       "userName" : "myUsername",
-
       "password" : "l33tp@assword!"
-
     }
 
 **Response**
@@ -38,21 +34,13 @@
 **Example Response**
 
     {
-
       "userId" : "15511",
-
       "userName" : "myUsername",
-
       "playerId" : "53311",
-
       "playerName" : "myUsername",
-
       "gamingGroupId" : "9151,
-
       "gamingGroupName" : "myUsername's Gaming Group",
-
       "authenticationToken" : "ijd7ad89fdijfdfjoiad8f7d8fua98uduf9839ajdjf"
-
     }
 
 **Possible Errors**
