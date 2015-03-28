@@ -7,9 +7,9 @@
 
 | Parameter | Description |
 |---------|----------|
-| **emailAddress** | Email address of the new Player |
-| **userName** | Username of the new Player |
-| **password** | Password of the new Player|
+| **emailAddress** | Email address of the new User|
+| **userName** | Username of the new User|
+| **password** | Password of the new User|
 
 
 **Example Request**
