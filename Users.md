@@ -1,5 +1,3 @@
-## Users
-
 ### `POST /api/v1/Users`
 **Description**: Register a new User and Gaming Group at the same time. Will also create a single Player with the same name as the new User. A confirmation email will be sent to the email address of the new User.
 
