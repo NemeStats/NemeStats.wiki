@@ -35,7 +35,6 @@
 
     {
       "userId" : "15511",
-      "userName" : "myUsername",
       "playerId" : "53311",
       "playerName" : "myUsername",
       "gamingGroupId" : "9151,
