@@ -29,4 +29,7 @@ As NemeStats is completely open source and free, we we've made the API completel
 ## Authentication
 [/Users](https://github.com/NemeStats/NemeStats/wiki/Users)
 
-/UserSessions
+[/UserSessions](https://github.com/NemeStats/NemeStats/wiki/UserSessions)
+
+## Gaming Groups
+[/GamingGroups/{id}/PlayedGames](https://github.com/NemeStats/NemeStats/wiki/PlayedGames)
