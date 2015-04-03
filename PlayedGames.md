@@ -3,6 +3,9 @@
 
 **Supported Versions**: This service is consistent through all version of the API.
 
+#### Request
+
+
 **Headers**
 
 | Header | Description |
@@ -61,7 +64,7 @@ In the below example, there were four players with a 1st place, 2nd place, and t
           }
     }
 
-**Response**
+#### Response
 
 | Parameter | Description |
 |---------|----------|
@@ -75,4 +78,4 @@ In the below example, there were four players with a 1st place, 2nd place, and t
     }
 
 **Possible Errors**
-Returns an HTTP 401 status code with a descriptive message if the userName/password combination was not valid.
+Returns an HTTP 401 status code if the authentication token is not valid (or is no longer valid).
