@@ -78,4 +78,5 @@ In the below example, there were four players with a 1st place, 2nd place, and t
     }
 
 **Possible Errors**
+
 Returns an HTTP 401 status code if the authentication token is not valid (or is no longer valid).
