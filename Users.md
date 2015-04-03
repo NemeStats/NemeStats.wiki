@@ -3,7 +3,7 @@
 
 **Supported Versions**: This service is consistent through all version of the API.
 
-**Parameters**
+#### Request
 
 | Parameter | Description |
 |---------|----------|
@@ -20,7 +20,7 @@
       "password" : "l33tp@assword!"
     }
 
-**Response**
+#### Response
 
 | Parameter | Description |
 |---------|----------|
