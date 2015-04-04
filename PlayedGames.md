@@ -18,7 +18,7 @@
 | Parameter | Description |
 |---------|----------|
 | **gameDefinitionId** | NemeStats unique identifier for the Game Definition of the Played Game being recorded. |
-| datePlayed | The date the game was played in YYYY-MM-DD format (e.g. 2015-04-29). |
+| datePlayed | The date the game was played in yyyy-MM-dd format (e.g. 2015-04-29). |
 | notes | Any notes or comments that the User wants to record about the game for future reference. |
 | **playerGameResults** | A collection of objects specifying the game rank and points scored for each Player. See below table for details. |
 
