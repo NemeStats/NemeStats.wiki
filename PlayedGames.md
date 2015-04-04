@@ -20,9 +20,9 @@
 | **gameDefinitionId** | NemeStats unique identifier for the Game Definition of the Played Game being recorded. |
 | datePlayed | The date the game was played in yyyy-MM-dd format (e.g. 2015-04-29). |
 | notes | Any notes or comments that the User wants to record about the game for future reference. |
-| **playerGameResults** | A collection of objects specifying the game rank and points scored for each Player. See below table for details. |
+| **playerRanks** | A collection of PlayerRank objects specifying the game rank and points scored for each Player. See below table for details. |
 
-**Definition of playerGameResults nested object:**
+**Definition of playerRanks nested object:**
 
 
 | Nested Field | Description |
