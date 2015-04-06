@@ -93,10 +93,7 @@ Returns an HTTP 401 status code if:
 
 **Example Request**
 
-In the below example, there were four players with a 1st place, 2nd place, and two 3rd place ranks.
-
 /api/v1/GamingGroups/1/PlayedGames
-
 
 #### Response
 
