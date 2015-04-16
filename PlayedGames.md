@@ -122,6 +122,7 @@ Returns an HTTP 401 status code if:
 | nemeStatsPointsAwarded | Integer representing the number of NemeStats points the player was awarded for their rank in the Played Game.|
 
 **Example Response**
+```json
     {
       "id" : 1234,
       "gamingGroupId" : 21,
@@ -161,3 +162,4 @@ Returns an HTTP 401 status code if:
             "nemeStatsPointsAwarded" : 6
           }
     }
+```
