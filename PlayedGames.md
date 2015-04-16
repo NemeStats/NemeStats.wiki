@@ -38,29 +38,29 @@
 In the below example, there were four players with a 1st place, 2nd place, and two 3rd place ranks.
 
     {
-      "gameDefinitionId" : "1234",
+      "gameDefinitionId" : 1234,
       "datePlayed" : "2015-04-05",
       "notes" : "Erica destroyed us with her harpy shoes of the bear-goddess",
       "playerGameResults" : [ 
           { 
-            "playerId" : "456", 
-            "gameRank" : "1", 
-            "pointsScored" : "15" 
+            "playerId" : 456, 
+            "gameRank" : 1, 
+            "pointsScored" : 15 
           }, 
           { 
-            "playerId" : "678", 
-            "gameRank" : "2", 
-            "pointsScored" : "13" 
+            "playerId" : 678, 
+            "gameRank" : 2, 
+            "pointsScored" : 13 
           }, 
           { 
-            "playerId" : "356", 
-            "gameRank" : "3", 
-            "pointsScored" : "9" 
+            "playerId" : 356, 
+            "gameRank" : 3, 
+            "pointsScored" : 9 
           },
           { 
-            "playerId" : "9175", 
-            "gameRank" : "3", 
-            "pointsScored" : "9" 
+            "playerId" : 9175, 
+            "gameRank" : 3, 
+            "pointsScored" : 9 
           }
     }
 
@@ -74,7 +74,7 @@ In the below example, there were four players with a 1st place, 2nd place, and t
 **Example Response**
 
     {
-      "playedGameId" : "31995"
+      playedGameId : 31995
     }
 
 **Possible Errors**
@@ -123,9 +123,9 @@ Returns an HTTP 401 status code if:
 
 **Example Response**
     {
-      "id" : "1234",
-      "gamingGroupId" : "21",
-      "gameDefinitionId" : "11514",
+      "id" : 1234,
+      "gamingGroupId" : 21,
+      "gameDefinitionId" : 11514,
       "gameName" : "Small World (2009)"
       "boardGameGeekObjectId" : "40692",
       "datePlayed" : "2015-04-05",
@@ -133,31 +133,31 @@ Returns an HTTP 401 status code if:
       "notes" : "Erica destroyed us with her harpy shoes of the bear-goddess",
       "playerGameResults" : [ 
           { 
-            "playerId" : "456", 
+            "playerId" : 456, 
             "playerName" : "Erica", 
-            "gameRank" : "1", 
-            "pointsScored" : "25",
-            "nemeStatsPointsAwarded" : "19"
+            "gameRank" : 1, 
+            "pointsScored" : 25,
+            "nemeStatsPointsAwarded" : 19
           }, 
           { 
-            "playerId" : "6278", 
+            "playerId" : 6278, 
             "playerName" : "Jim", 
-            "gameRank" : "2", 
-            "pointsScored" : "18",
-            "nemeStatsPointsAwarded" : "11"
+            "gameRank" : 2, 
+            "pointsScored" : 18,
+            "nemeStatsPointsAwarded" : 11
           }, 
           { 
-            "playerId" : "456", 
+            "playerId" : 456, 
             "playerName" : "Steve", 
-            "gameRank" : "3", 
-            "pointsScored" : "14",
-            "nemeStatsPointsAwarded" : "6"
+            "gameRank" : 3, 
+            "pointsScored" : 14,
+            "nemeStatsPointsAwarded" : 6
           },
           { 
-            "playerId" : "456", 
+            "playerId" : 456, 
             "playerName" : "Eater of Galaxies", 
-            "gameRank" : "3", 
-            "pointsScored" : "14",
-            "nemeStatsPointsAwarded" : "6"
+            "gameRank" : 3, 
+            "pointsScored" : 14,
+            "nemeStatsPointsAwarded" : 6
           }
     }
