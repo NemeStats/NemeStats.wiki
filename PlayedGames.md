@@ -149,5 +149,6 @@ Returns an HTTP 401 status code if:
             "pointsScored" : 14,
             "nemeStatsPointsAwarded" : 6
           }
+      ]
     }
 ```
