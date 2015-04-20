@@ -63,6 +63,7 @@ In the below example, there were four players with a 1st place, 2nd place, and t
             "gameRank" : 3, 
             "pointsScored" : 9 
           }
+      ]
     }
 ```
 
