@@ -37,6 +37,7 @@
 
 In the below example, there were four players with a 1st place, 2nd place, and two 3rd place ranks.
 
+```json
     {
       "gameDefinitionId" : 1234,
       "datePlayed" : "2015-04-05",
@@ -63,6 +64,7 @@ In the below example, there were four players with a 1st place, 2nd place, and t
             "pointsScored" : 9 
           }
     }
+```
 
 #### Response
 
@@ -73,9 +75,11 @@ In the below example, there were four players with a 1st place, 2nd place, and t
 
 **Example Response**
 
+```json
     {
       playedGameId : 31995
     }
+```
 
 **Possible Errors**
 
@@ -93,33 +97,16 @@ Returns an HTTP 401 status code if:
 
 **Example Request**
 
-/api/v1/GamingGroups/1/PlayedGames
+/api/v1/GamingGroups/1/PlayedGames?startDateGameLastUpdated=2015-04-13&maximumNumberOfResults=1000
 
 #### Response
 
-**Parameters**
+**Query String Parameters**
 
 | Parameter | Description |
 |---------|----------|
-| id | NemeStats unique identifier for the Played Game. |
-| gamingGroupId | NemeStats unique identifier for the Gaming Group that played the game. |
-| gameDefinitionId| NemeStats unique identifier for the Game Definition. |
-| boardGameGeekObjectId | (Optional) BoardGameGeek unique identifier for the game. |
-| gameDefinitionName | Name for the game (as it was entered in NemeStats). This may or may not match the corresponding BoardGameGeek name (if one exists). |
-| datePlayed | The date the Played Game was played in yyyy-MM-dd format (e.g. 2015-04-29) |
-| dateRecorded | The date the Played Game was recorded in yyyy-MM-dd format (e.g. 2015-04-29). |
-| notes | (Optional) notes that were recorded related to the Played Game. |
-| playerGameResults| A collection of playerGameResult objects with information regarding the rank and points scored for each player. See details below. |
-
-**Definition of playerGameResult nested object:**
-
-| Nested Field | Description |
-|---------|----------|
-| playerId | NemeStats unique identifier for the Player. |
-| playerName | Name of the Player. |
-| gameRank | The corresponding rank of the Player in this Played Game. A rank of 1 means the Player got first place, 2 means second place, and so on. |
-| pointsScored| (Optional) Integer number of points the Player scored in the Played Game. |
-| nemeStatsPointsAwarded | Integer representing the number of NemeStats points the player was awarded for their rank in the Played Game.|
+| startDateGameLastUpdated | If set, all Played Games returned will be greater than or equal to this date. Dates must be in yyyy-MM-dd format. |
+| maximumNumberOfResults | The maximum number of results to be returned. The default is no limit. |
 
 **Example Response**
 ```json
