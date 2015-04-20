@@ -78,7 +78,7 @@ In the below example, there were four players with a 1st place, 2nd place, and t
 
 ```json
     {
-      playedGameId : 31995
+      "playedGameId" : 31995
     }
 ```
 
