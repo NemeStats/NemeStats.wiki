@@ -114,6 +114,7 @@ Returns an HTTP 401 status code if:
     {
       "id" : 1234,
       "gamingGroupId" : 21,
+      "gamingGroupName" : "Summertime Board Gamers",
       "gameDefinitionId" : 11514,
       "gameName" : "Small World (2009)",
       "boardGameGeekObjectId" : "40692",
