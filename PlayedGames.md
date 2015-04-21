@@ -100,56 +100,100 @@ Returns an HTTP 401 status code if:
 
 /api/v1/GamingGroups/1/PlayedGames?startDateGameLastUpdated=2015-04-13&maximumNumberOfResults=1000
 
-#### Response
-
-**Query String Parameters**
-
 | Parameter | Description |
 |---------|----------|
 | startDateGameLastUpdated | If set, all Played Games returned will be greater than or equal to this date. Dates must be in yyyy-MM-dd format. |
 | maximumNumberOfResults | The maximum number of results to be returned. The default is no limit. |
 
+
+#### Response
+
+**Query String Parameters**
+
+
+
 **Example Response**
 ```json
+[
     {
-      "id" : 1234,
-      "gamingGroupId" : 21,
-      "gamingGroupName" : "Summertime Board Gamers",
-      "gameDefinitionId" : 11514,
-      "gameName" : "Small World (2009)",
-      "boardGameGeekObjectId" : "40692",
-      "datePlayed" : "2015-04-05",
-      "dateRecorded" : "2015-04-07",
-      "notes" : "Erica destroyed us with her harpy shoes of the bear-goddess",
-      "playerGameResults" : [ 
-          { 
-            "playerId" : 456, 
-            "playerName" : "Erica", 
-            "gameRank" : 1, 
-            "pointsScored" : 25,
-            "nemeStatsPointsAwarded" : 19
-          }, 
-          { 
-            "playerId" : 6278, 
-            "playerName" : "Jim", 
-            "gameRank" : 2, 
-            "pointsScored" : 18,
-            "nemeStatsPointsAwarded" : 11
-          }, 
-          { 
-            "playerId" : 456, 
-            "playerName" : "Steve", 
-            "gameRank" : 3, 
-            "pointsScored" : 14,
-            "nemeStatsPointsAwarded" : 6
-          },
-          { 
-            "playerId" : 456, 
-            "playerName" : "Eater of Galaxies", 
-            "gameRank" : 3, 
-            "pointsScored" : 14,
-            "nemeStatsPointsAwarded" : 6
-          }
-      ]
+        "playerGameResults":[
+            {
+                "playerId":11,
+                "playerName":"Charles Cai",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":2
+            },
+            {
+                "playerId":1018,
+                "playerName":"Marcus",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":2
+            },
+            {
+                "playerId":9,
+                "playerName":"Tosho",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":2
+            }
+        ],
+        "playedGameId":16098,
+        "gameDefinitionId":7720,
+        "gameDefinitionName":"Dead of Winter: A Crossroads Game (2014)",
+        "gamingGroupId":1,
+        "gamingGroupName":"RIDGID Board Gamers",
+        "boardGameGeekObjectId":150376,
+        "datePlayed":"2015-03-06T00:00:00",
+        "dateLastUpdated":"2015-03-06T18:11:17.33"
+    },
+    {
+        "playerGameResults":[
+            {
+                "playerId":9,
+                "playerName":"Tosho",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":4
+            },
+            {
+                "playerId":11,
+                "playerName":"Charles Cai",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":4
+            },
+            {
+                "playerId":12,
+                "playerName":"jakejgordon",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":4
+            },
+            {
+                "playerId":1018,
+                "playerName":"Marcus",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":4
+            },
+            {
+                "playerId":10,
+                "playerName":"Tina",
+                "gameRank":2,
+                "pointsScored":null,
+                "nemeStatsPointsAwarded":4
+            }
+        ],
+        "playedGameId":16097,
+        "gameDefinitionId":7720,
+        "gameDefinitionName":"Dead of Winter: A Crossroads Game (2014)",
+        "gamingGroupId":1,
+        "gamingGroupName":"RIDGID Board Gamers",
+        "boardGameGeekObjectId":150376,
+        "datePlayed":"2015-03-06T00:00:00",
+        "dateLastUpdated":"2015-03-06T17:34:02.473"
     }
+]
 ```
